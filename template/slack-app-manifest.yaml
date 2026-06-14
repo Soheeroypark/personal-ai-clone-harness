@@ -1,0 +1,30 @@
+# Slack 앱 만들 때 그대로 붙여넣어도 되고, 손으로 만들어도 됨.
+# 봇 이름(name, display_name, description)은 본인이 정한 이름으로 바꿀 것.
+display_information:
+  name: My-AI-Clone
+  description: 내 디지털 클론 — 나를 깊이 알고 나보다 더 이성적으로 판단해주는 AI 비서.
+  background_color: "#1a1a1a"
+features:
+  bot_user:
+    display_name: My-AI-Clone
+    always_online: true
+oauth_config:
+  scopes:
+    bot:
+      - app_mentions:read
+      - chat:write
+      - channels:history
+      - groups:history
+      - im:history
+      - im:write
+      - users:read
+settings:
+  event_subscriptions:
+    bot_events:
+      - app_mention
+      - message.im
+  interactivity:
+    is_enabled: false
+  org_deploy_enabled: false
+  socket_mode_enabled: true
+  token_rotation_enabled: false
